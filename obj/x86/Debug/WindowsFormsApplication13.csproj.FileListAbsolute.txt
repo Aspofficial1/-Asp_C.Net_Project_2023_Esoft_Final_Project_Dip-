@@ -1,0 +1,50 @@
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\bin\Debug\WindowsFormsApplication13.exe
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\bin\Debug\WindowsFormsApplication13.pdb
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Form1.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Properties.Resources.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.csproj.GenerateResource.Cache
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.exe
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.pdb
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormAdminDashboard.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormDashboard.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formloading.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormTacherDashboard.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormStudent.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormRegisterstudent.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormStudent6to9.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormStudentad6E.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormStudentAddFor6S.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormClassFor12and13.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formstudent12to13.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formstudent12and13SBio.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.csprojResolveAssemblyReference.cache
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormmathsSinhala12.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formart12sinhala.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formcommeac12Sinhala.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormClassfor12to13english.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Form12mathsEnglish.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formart12english.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formbio12english.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formcomx12english.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormStudentAtt.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Formresult10and11.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormResultDas.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormTeacherRegister.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormTeachersAttdance.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormstudentFee.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormTachersSalery.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormResult6to9.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormResult12To13.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormResgisterEmpolar.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.Form2.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormLodingSelecting.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormAdminPassWord.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.formstudntlist.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormNewPassWordAndUSername.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormAdminAndEmplyeeList.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormTeacherTable.resources
+C:\Users\blcab\Desktop\main school\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.FormAttndaceDashBoard.resources
+C:\Users\LENOVO\Desktop\elms parctica l E174094\project\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.exe
+C:\Users\LENOVO\Desktop\elms parctica l E174094\project\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.pdb
+E:\elms parctica l E174094\project\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.exe
+E:\elms parctica l E174094\project\WindowsFormsApplication13\WindowsFormsApplication13\obj\x86\Debug\WindowsFormsApplication13.pdb
